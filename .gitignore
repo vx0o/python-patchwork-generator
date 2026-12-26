@@ -1,9 +1,0 @@
-# Python cache and local environments
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-
-# Local IDE and system files
-.vscode/
-.DS_Store
